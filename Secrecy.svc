@@ -1,0 +1,1 @@
+﻿<%@ ServiceHost Language="C#" Debug="true" Service="SBSM_GRP_PRJ_WEB.Secrecy" CodeBehind="Secrecy.svc.cs" %>

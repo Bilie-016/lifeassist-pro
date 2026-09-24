@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.34902.97
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SBSM_GRP_PRJ_WEB", "SBSM_GRP_PRJ_WEB.csproj", "{93478433-9F7C-44DC-9283-5968B0F8A811}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{93478433-9F7C-44DC-9283-5968B0F8A811}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{93478433-9F7C-44DC-9283-5968B0F8A811}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{93478433-9F7C-44DC-9283-5968B0F8A811}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{93478433-9F7C-44DC-9283-5968B0F8A811}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3E62E69E-869B-473B-9730-977E67CB8FB0}
+	EndGlobalSection
+EndGlobal

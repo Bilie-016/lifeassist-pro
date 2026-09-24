@@ -1,0 +1,555 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{93478433-9F7C-44DC-9283-5968B0F8A811}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SBSM_GRP_PRJ_WEB</RootNamespace>
+    <AssemblyName>SBSM_GRP_PRJ_WEB</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <WcfConfigValidationEnabled>True</WcfConfigValidationEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BouncyCastle.Cryptography, Version=2.0.0.0, Culture=neutral, PublicKeyToken=072edcf4a5328938, processorArchitecture=MSIL">
+      <HintPath>packages\BouncyCastle.Cryptography.2.4.0\lib\net461\BouncyCastle.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="itextsharp, Version=5.5.13.4, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>packages\iTextSharp.5.5.13.4\lib\net461\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="About.aspx" />
+    <Content Include="AddProduct.aspx" />
+    <Content Include="AllReviews.aspx" />
+    <Content Include="assets\bootstrap\css\bootstrap-grid.css" />
+    <Content Include="assets\bootstrap\css\bootstrap-grid.min.css" />
+    <Content Include="assets\bootstrap\css\bootstrap-reboot.css" />
+    <Content Include="assets\bootstrap\css\bootstrap-reboot.min.css" />
+    <Content Include="assets\bootstrap\css\bootstrap.css" />
+    <Content Include="assets\bootstrap\css\bootstrap.min.css" />
+    <Content Include="assets\bootstrap\js\bootstrap.bundle.js" />
+    <Content Include="assets\bootstrap\js\bootstrap.bundle.min.js" />
+    <Content Include="assets\bootstrap\js\bootstrap.js" />
+    <Content Include="assets\bootstrap\js\bootstrap.min.js" />
+    <Content Include="assets\css\all.min.css" />
+    <Content Include="assets\css\animate.css" />
+    <Content Include="assets\css\bootstrap.min.css" />
+    <Content Include="assets\css\custom.css" />
+    <Content Include="assets\css\fontawesome.css" />
+    <Content Include="assets\css\fontawesome.min.css" />
+    <Content Include="assets\css\magnific-popup.css" />
+    <Content Include="assets\css\main.css" />
+    <Content Include="assets\css\meanmenu.min.css" />
+    <Content Include="assets\css\owl.carousel.css" />
+    <Content Include="assets\css\responsive.css" />
+    <Content Include="assets\css\scss\pages\_404.css" />
+    <Content Include="assets\css\slick-theme.css" />
+    <Content Include="assets\css\slick-theme.min.css" />
+    <Content Include="assets\css\slick.min.css" />
+    <Content Include="assets\css\templatemo.css" />
+    <Content Include="assets\css\templatemo.min.css" />
+    <Content Include="assets\img\about-hero.svg" />
+    <Content Include="assets\img\ajax-loader.gif" />
+    <Content Include="assets\img\apple-icon.png" />
+    <Content Include="assets\img\banner_img_01.jpg" />
+    <Content Include="assets\img\banner_img_02.jpg" />
+    <Content Include="assets\img\banner_img_03.jpg" />
+    <Content Include="assets\img\brand_01.png" />
+    <Content Include="assets\img\brand_02.png" />
+    <Content Include="assets\img\brand_03.png" />
+    <Content Include="assets\img\brand_04.png" />
+    <Content Include="assets\img\category_img_01.jpg" />
+    <Content Include="assets\img\category_img_02.jpg" />
+    <Content Include="assets\img\category_img_03.jpg" />
+    <Content Include="assets\img\favicon.ico" />
+    <Content Include="assets\img\feature_prod_01.jpg" />
+    <Content Include="assets\img\feature_prod_02.jpg" />
+    <Content Include="assets\img\feature_prod_03.jpg" />
+    <Content Include="assets\img\Logo.jpg" />
+    <Content Include="assets\img\product_single_01.jpg" />
+    <Content Include="assets\img\product_single_02.jpg" />
+    <Content Include="assets\img\product_single_03.jpg" />
+    <Content Include="assets\img\product_single_04.jpg" />
+    <Content Include="assets\img\product_single_05.jpg" />
+    <Content Include="assets\img\product_single_06.jpg" />
+    <Content Include="assets\img\product_single_07.jpg" />
+    <Content Include="assets\img\product_single_08.jpg" />
+    <Content Include="assets\img\product_single_09.jpg" />
+    <Content Include="assets\img\product_single_10.jpg" />
+    <Content Include="assets\img\shop_01.jpg" />
+    <Content Include="assets\img\shop_02.jpg" />
+    <Content Include="assets\img\shop_03.jpg" />
+    <Content Include="assets\img\shop_04.jpg" />
+    <Content Include="assets\img\shop_05.jpg" />
+    <Content Include="assets\img\shop_06.jpg" />
+    <Content Include="assets\img\shop_07.jpg" />
+    <Content Include="assets\img\shop_08.jpg" />
+    <Content Include="assets\img\shop_09.jpg" />
+    <Content Include="assets\img\shop_10.jpg" />
+    <Content Include="assets\img\shop_11.jpg" />
+    <Content Include="assets\js\bootstrap.bundle.min.js" />
+    <Content Include="assets\js\custom.js" />
+    <Content Include="assets\js\form-validate.js" />
+    <Content Include="assets\js\jquery-1.11.0.min.js" />
+    <Content Include="assets\js\jquery-1.11.3.min.js" />
+    <Content Include="assets\js\jquery-migrate-1.2.1.min.js" />
+    <Content Include="assets\js\jquery.countdown.js" />
+    <Content Include="assets\js\jquery.isotope-3.0.6.min.js" />
+    <Content Include="assets\js\jquery.magnific-popup.min.js" />
+    <Content Include="assets\js\jquery.meanmenu.min.js" />
+    <Content Include="assets\js\main.js" />
+    <Content Include="assets\js\owl.carousel.min.js" />
+    <Content Include="assets\js\slick.min.js" />
+    <Content Include="assets\js\sticker.js" />
+    <Content Include="assets\js\templatemo.js" />
+    <Content Include="assets\js\templatemo.min.js" />
+    <Content Include="assets\js\waypoints.js" />
+    <Content Include="assets\webfonts\fa-brands-400.svg" />
+    <Content Include="assets\webfonts\fa-regular-400.svg" />
+    <Content Include="assets\webfonts\fa-solid-900.svg" />
+    <Content Include="assets\webfonts\slick.svg" />
+    <Content Include="Cart.aspx" />
+    <Content Include="Checkout.aspx" />
+    <Content Include="Connected Services\ServiceReference1\SBSM_GRP_PRJ_WEB.ServiceReference1.CartItem.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Content>
+    <Content Include="Connected Services\ServiceReference1\SBSM_GRP_PRJ_WEB.ServiceReference1.DataProduct.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Content>
+    <Content Include="Connected Services\ServiceReference1\SBSM_GRP_PRJ_WEB.ServiceReference1.DataProductReview.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Content>
+    <Content Include="Connected Services\ServiceReference1\SBSM_GRP_PRJ_WEB.ServiceReference1.DataUser.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Content>
+    <Content Include="Contact.aspx" />
+    <Content Include="DeleteProduct.aspx" />
+    <Content Include="EditProduct.aspx" />
+    <Content Include="Electric_wheelchair_Explorer_Lite%281%29.jpg" />
+    <Content Include="Electric_wheelchair_Explorer_Lite%282%29.jpg" />
+    <Content Include="Electric_wheelchair_Explorer_Lite%283%29.jpg" />
+    <Content Include="Electric_wheelchair_Explorer_Lite.jpg" />
+    <Content Include="Electric_wheelchair_OrangeExplorer%281%29.jpg" />
+    <Content Include="Electric_wheelchair_OrangeExplorer%282%29.jpg" />
+    <Content Include="Electric_wheelchair_OrangeExplorer%283%29.jpg" />
+    <Content Include="Electric_wheelchair_OrangeExplorer.jpg" />
+    <Content Include="ErgonomicFoldableUnderarmCrutches%281%29.jpeg" />
+    <Content Include="ErgonomicFoldableUnderarmCrutches%282%29.jpeg" />
+    <Content Include="ErgonomicFoldableUnderarmCrutches%283%29.jpeg" />
+    <Content Include="ErgonomicFoldableUnderarmCrutches.jpeg" />
+    <Content Include="ForearmCrutchesforAdultsx2UnitsOpenCuff%281%29.jpeg" />
+    <Content Include="ForearmCrutchesforAdultsx2UnitsOpenCuff%282%29.jpeg" />
+    <Content Include="ForearmCrutchesforAdultsx2UnitsOpenCuff%283%29.jpeg" />
+    <Content Include="ForearmCrutchesforAdultsx2UnitsOpenCuff.jpeg" />
+    <Content Include="Global.asax" />
+    <Content Include="Hearing aids\Screenshot 2024-10-08 005616.png" />
+    <Content Include="Invoice.aspx" />
+    <Content Include="Lightweight_Manual_Wheelchair_Classique.jpg" />
+    <Content Include="Logout.aspx" />
+    <Content Include="M1Glasses.jpeg" />
+    <Content Include="M2Glasses.jpg" />
+    <Content Include="M3Glasses.jpeg" />
+    <Content Include="ManualLightweight_Manual_Wheelchair_Classique %281%29.jpg" />
+    <Content Include="ManualLightweight_Manual_Wheelchair_Classique %283%29.jpg" />
+    <Content Include="ManualLightweight_Manual_Wheelchair_Classique%282%29.jpg" />
+    <Content Include="PepeForearmCrutchesforAdultsx2UnitsOpenCuffCrutches%281%29.jpeg" />
+    <Content Include="PepeForearmCrutchesforAdultsx2UnitsOpenCuffCrutches%282%29.jpeg" />
+    <Content Include="PepeForearmCrutchesforAdultsx2UnitsOpenCuffCrutches%283%29.jpeg" />
+    <Content Include="PepeForearmCrutchesforAdultsx2UnitsOpenCuffCrutches.jpeg" />
+    <Content Include="PoweredElectricWheelchairExplorerElite%281%29.jpg" />
+    <Content Include="PoweredElectricWheelchairExplorerElite%282%29.jpg" />
+    <Content Include="PoweredElectricWheelchairExplorerElite%283%29.jpg" />
+    <Content Include="PoweredElectricWheelchairExplorerElite.jpg" />
+    <Content Include="Reports.aspx" />
+    <Content Include="ReviewProduct.aspx" />
+    <Content Include="RollatorDriveMedicalDiamondDeluxeSilver%281%29.jpg" />
+    <Content Include="RollatorDriveMedicalDiamondDeluxeSilver%282%29.jpg" />
+    <Content Include="RollatorDriveMedicalDiamondDeluxeSilver%283%29.jpg" />
+    <Content Include="RollatorDriveMedicalDiamondDeluxeSilver.jpg" />
+    <Content Include="RollatorDriveMedicalR6Lightweight Aluminium%281%29.jpg" />
+    <Content Include="RollatorDriveMedicalR6Lightweight Aluminium%282%29.jpg" />
+    <Content Include="RollatorDriveMedicalR6Lightweight Aluminium%283%29.jpg" />
+    <Content Include="RollatorDriveMedicalR6Lightweight Aluminium.jpg" />
+    <Content Include="Secrecy.svc" />
+    <Content Include="Specs1.jpeg" />
+    <Content Include="Specs2.jpeg" />
+    <Content Include="Specs3.jpeg" />
+    <Content Include="Transport Wheelchair  Drive Medical Expedition.jpg" />
+    <Content Include="Transport Wheelchair Drive Medical Expedition%281%29.jpg" />
+    <Content Include="UpdateReview.aspx" />
+    <Content Include="Wheelchair Drive Medical Travelite %281%29.jpg" />
+    <Content Include="Wheelchair Drive Medical Travelite %282%29.jpg" />
+    <Content Include="Wheelchair Drive Medical Travelite %283%29.jpg" />
+    <Content Include="Wheelchair Drive Medical Travelite.jpg" />
+    <Content Include="assets\css\scss\base\_mixins.scss" />
+    <Content Include="assets\css\scss\base\_typography.scss" />
+    <Content Include="assets\css\scss\base\_variables.scss" />
+    <Content Include="assets\css\scss\common\_common.scss" />
+    <Content Include="assets\css\scss\common\_footer.scss" />
+    <Content Include="assets\css\scss\common\_header.scss" />
+    <Content Include="assets\css\scss\common\_hover.scss" />
+    <Content Include="assets\css\scss\main.scss" />
+    <Content Include="assets\css\scss\pages\_404.scss" />
+    <Content Include="assets\css\scss\pages\_about.scss" />
+    <Content Include="assets\css\scss\pages\_contact.scss" />
+    <Content Include="assets\css\scss\pages\_shop.scss" />
+    <Content Include="assets\css\scss\prepros-6.config" />
+    <Content Include="assets\css\scss\sections\_about.scss" />
+    <Content Include="assets\css\scss\sections\_cart-banner.scss" />
+    <Content Include="assets\css\scss\sections\_hero.scss" />
+    <Content Include="assets\css\scss\sections\_list.scss" />
+    <Content Include="assets\css\scss\sections\_news.scss" />
+    <Content Include="assets\css\scss\sections\_shop-banner.scss" />
+    <Content Include="assets\css\scss\sections\_testimonials.scss" />
+    <Content Include="assets\bootstrap\css\bootstrap-grid.css.map" />
+    <Content Include="assets\bootstrap\css\bootstrap-grid.min.css.map" />
+    <Content Include="assets\bootstrap\css\bootstrap-reboot.css.map" />
+    <Content Include="assets\bootstrap\css\bootstrap-reboot.min.css.map" />
+    <Content Include="assets\bootstrap\css\bootstrap.css.map" />
+    <Content Include="assets\bootstrap\css\bootstrap.min.css.map" />
+    <Content Include="assets\bootstrap\js\bootstrap.bundle.js.map" />
+    <Content Include="assets\bootstrap\js\bootstrap.bundle.min.js.map" />
+    <Content Include="assets\bootstrap\js\bootstrap.js.map" />
+    <Content Include="assets\bootstrap\js\bootstrap.min.js.map" />
+    <None Include="Connected Services\ServiceReference1\Service1.disco" />
+    <None Include="Connected Services\ServiceReference1\configuration91.svcinfo" />
+    <None Include="Connected Services\ServiceReference1\configuration.svcinfo" />
+    <None Include="Connected Services\ServiceReference1\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <Content Include="Hearing aids\Behind_the_ear_1.1.jpg" />
+    <Content Include="Hearing aids\Behind_the_ear_1.2.jpg" />
+    <Content Include="Hearing aids\Behind_the_ear_1.3.jpg" />
+    <Content Include="Hearing aids\Behind_the_ear_1_Sound_Amplifier_Hearing_Aid.jpg" />
+    <Content Include="Hearing aids\Behind_the_ear_2_1.jpg" />
+    <Content Include="Hearing aids\Behind_the_ear_2_2.jpg" />
+    <Content Include="Hearing aids\Behind_the_ear_2_3.jpg" />
+    <Content Include="Hearing aids\Behind_the_ear_2_Visible_Wireless_Hearing_Aid.jpg" />
+    <Content Include="Hearing aids\Behind_the_ear_3_1.jpg" />
+    <Content Include="Hearing aids\Behind_the_ear_3_2.jpg" />
+    <Content Include="Hearing aids\Behind_the_ear_3_3.jpg" />
+    <Content Include="Hearing aids\Behind_the_ear_3_Noise_Cancelling_Hearing_Aid.jpg" />
+    <Content Include="Hearing aids\In_The_Ear_1_1.png" />
+    <Content Include="Hearing aids\In_The_Ear_1_2.png" />
+    <Content Include="Hearing aids\In_The_Ear_1_3.png" />
+    <Content Include="Hearing aids\In_The_Ear_1_Ear_Bud_Hearing_Aid.png" />
+    <Content Include="Hearing aids\In_The_Ear_2_1.png" />
+    <Content Include="Hearing aids\In_The_Ear_2_2.png" />
+    <Content Include="Hearing aids\In_The_Ear_2_3.png" />
+    <Content Include="Hearing aids\In_The_Ear_2_Adjustable_Digital_Hearing_Aid.jpg" />
+    <Content Include="Hearing aids\In_The_Ear_3_1.png" />
+    <Content Include="Hearing aids\In_The_Ear_3_2.png" />
+    <Content Include="Hearing aids\In_The_Ear_3_3.png" />
+    <Content Include="Hearing aids\In_The_Ear_3_Discreet_Hearing_Aid.png" />
+    <Content Include="Hearing aids\Receiver_In_The_Ear_1_1.jpg" />
+    <Content Include="Hearing aids\Receiver_In_The_Ear_1_2.jpg" />
+    <Content Include="Hearing aids\Receiver_In_The_Ear_1_3.jpg" />
+    <Content Include="Hearing aids\Receiver_In_The_Ear_1_Behind_the_Ear.jpg" />
+    <Content Include="Hearing aids\Receiver_In_The_Ear_2_1.jpg" />
+    <Content Include="Hearing aids\Receiver_In_The_Ear_2_2.jpg" />
+    <Content Include="Hearing aids\Receiver_In_The_Ear_2_3.jpg" />
+    <Content Include="Hearing aids\Receiver_In_The_Ear_2_Programmable_Hearing_Aid.jpg" />
+    <Content Include="Hearing aids\Receiver_In_The_Ear_3_1.jpg" />
+    <Content Include="Hearing aids\Receiver_In_The_Ear_3_2.jpg" />
+    <Content Include="Hearing aids\Receiver_In_The_Ear_3_3.jpg" />
+    <Content Include="Hearing aids\Receiver_In_The_Ear_3_Digital_Hearing_Aid.jpg" />
+    <Content Include="Home.aspx" />
+    <Content Include="Login.aspx" />
+    <Content Include="Register.aspx" />
+    <Content Include="Shop.aspx" />
+    <Content Include="SingleProduct.aspx" />
+    <Content Include="styles.css" />
+    <Content Include="Transport Wheelchair Drive Medical Expedition%282%29.jpg" />
+    <Content Include="WalkerKidsNimboMediumRed%281%29.jpg" />
+    <Content Include="WalkerKidsNimboMediumRed%282%29.jpg" />
+    <Content Include="WalkerKidsNimboMediumRed%283%29.jpg" />
+    <Content Include="WalkerKidsNimboMediumRed.jpg" />
+    <Content Include="Web.config" />
+    <None Include="Connected Services\ServiceReference1\Service11.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Connected Services\ServiceReference1\Service12.xsd">
+      <SubType>Designer</SubType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="About.aspx.cs">
+      <DependentUpon>About.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="About.aspx.designer.cs">
+      <DependentUpon>About.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AddProduct.aspx.cs">
+      <DependentUpon>AddProduct.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AddProduct.aspx.designer.cs">
+      <DependentUpon>AddProduct.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AllReviews.aspx.cs">
+      <DependentUpon>AllReviews.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AllReviews.aspx.designer.cs">
+      <DependentUpon>AllReviews.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Cart.aspx.cs">
+      <DependentUpon>Cart.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Cart.aspx.designer.cs">
+      <DependentUpon>Cart.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Checkout.aspx.cs">
+      <DependentUpon>Checkout.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Checkout.aspx.designer.cs">
+      <DependentUpon>Checkout.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Connected Services\ServiceReference1\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="Contact.aspx.cs">
+      <DependentUpon>Contact.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Contact.aspx.designer.cs">
+      <DependentUpon>Contact.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DeleteProduct.aspx.cs">
+      <DependentUpon>DeleteProduct.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DeleteProduct.aspx.designer.cs">
+      <DependentUpon>DeleteProduct.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="EditProduct.aspx.cs">
+      <DependentUpon>EditProduct.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EditProduct.aspx.designer.cs">
+      <DependentUpon>EditProduct.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="Home.aspx.cs">
+      <DependentUpon>Home.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Home.aspx.designer.cs">
+      <DependentUpon>Home.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Invoice.aspx.cs">
+      <DependentUpon>Invoice.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Invoice.aspx.designer.cs">
+      <DependentUpon>Invoice.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ISecrecy.cs" />
+    <Compile Include="LifeAssist.Master.cs">
+      <DependentUpon>LifeAssist.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LifeAssist.Master.designer.cs">
+      <DependentUpon>LifeAssist.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Login.aspx.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Login.aspx.designer.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Logout.aspx.cs">
+      <DependentUpon>Logout.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Logout.aspx.designer.cs">
+      <DependentUpon>Logout.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Register.aspx.cs">
+      <DependentUpon>Register.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Register.aspx.designer.cs">
+      <DependentUpon>Register.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports.aspx.cs">
+      <DependentUpon>Reports.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reports.aspx.designer.cs">
+      <DependentUpon>Reports.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ReviewProduct.aspx.cs">
+      <DependentUpon>ReviewProduct.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ReviewProduct.aspx.designer.cs">
+      <DependentUpon>ReviewProduct.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Secrecy.svc.cs">
+      <DependentUpon>Secrecy.svc</DependentUpon>
+    </Compile>
+    <Compile Include="Shop.aspx.cs">
+      <DependentUpon>Shop.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Shop.aspx.designer.cs">
+      <DependentUpon>Shop.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SingleProduct.aspx.cs">
+      <DependentUpon>SingleProduct.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SingleProduct.aspx.designer.cs">
+      <DependentUpon>SingleProduct.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UpdateReview.aspx.cs">
+      <DependentUpon>UpdateReview.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UpdateReview.aspx.designer.cs">
+      <DependentUpon>UpdateReview.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="LifeAssist.Master" />
+    <Content Include="assets\webfonts\fa-brands-400.eot" />
+    <Content Include="assets\webfonts\fa-brands-400.ttf" />
+    <Content Include="assets\webfonts\fa-brands-400.woff" />
+    <Content Include="assets\webfonts\fa-brands-400.woff2" />
+    <Content Include="assets\webfonts\fa-regular-400.eot" />
+    <Content Include="assets\webfonts\fa-regular-400.ttf" />
+    <Content Include="assets\webfonts\fa-regular-400.woff" />
+    <Content Include="assets\webfonts\fa-regular-400.woff2" />
+    <Content Include="assets\webfonts\fa-solid-900.eot" />
+    <Content Include="assets\webfonts\fa-solid-900.ttf" />
+    <Content Include="assets\webfonts\fa-solid-900.woff" />
+    <Content Include="assets\webfonts\fa-solid-900.woff2" />
+    <Content Include="assets\webfonts\slick.eot" />
+    <Content Include="assets\webfonts\slick.ttf" />
+    <Content Include="assets\webfonts\slick.woff" />
+    <None Include="Connected Services\ServiceReference1\Service1.wsdl" />
+    <None Include="Connected Services\ServiceReference1\Service1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadataStorage Include="Connected Services\ServiceReference1\" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>59388</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:59388/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', 'packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
